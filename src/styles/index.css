@@ -1,0 +1,42 @@
+/* Базовые стили для визуализации блоков */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header, .navigation, .news-list, .exchange-rates, .search,
+.weather, .popular-links, .tv-program, .on-air {
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  padding: 15px;
+}
+
+.main-content {
+  display: flex;
+  gap: 20px;
+}
+
+.content {
+  flex: 2;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+.news-item, .popular-link-item, .tv-program-item, .on-air-item {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.search input {
+  width: 70%;
+  padding: 8px;
+}
+
+.search button {
+  padding: 8px 15px;
+  margin-left: 10px;
+}
